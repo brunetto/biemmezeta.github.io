@@ -1,0 +1,26 @@
+{# pages-grid.njk #}
+{% set gridTag = gridTag | default("explore") %}
+<div class="pages-grid">
+    {% for item in collections.all %}
+        {% set hasGridTag = false %}
+        {% for tag in item.data.tags %}
+            {% if tag | trim == gridTag %}
+                {% set hasGridTag = true %}
+            {% endif %}
+        {% endfor %}
+        {% if hasGridTag and item.url != page.url %}
+            <a href="{{ item.url }}" class="page-tile">
+                {% if item.data.grid_image %}
+                    <img src="{{ item.data.grid_image }}" alt="{{ item.data.title }}" loading="lazy">
+                    {% elif item.data.hero_image %}
+                        <img src="{{ item.data.hero_image }}" alt="{{ item.data.title }}" loading="lazy">
+                        {% else %}
+                            <div class="page-tile-placeholder"></div>
+                        {% endif %}
+                        <div class="page-tile-overlay">
+                            <h2 class="page-tile-title">{{ item.data.title }}</h2>
+                        </div>
+                    </a>
+                {% endif %}
+            {% endfor %}
+        </div>

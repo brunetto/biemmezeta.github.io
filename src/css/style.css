@@ -353,7 +353,7 @@ a {
     border-bottom: 1px solid transparent;
 }
 
-a:not(.gallery-item):not(.logo):hover {
+a:not(.gallery-item):not(.logo):not(.page-tile):hover {
     border-bottom: 1px solid currentColor;
 }
 
@@ -752,6 +752,139 @@ textarea:-webkit-autofill {
     line-height: 1.6;
     opacity: 0.8;
 }
+
+
+/* ================= PAGES GRID ================= */
+
+.pages-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    padding: 0 24px 80px;
+}
+
+.page-tile {
+    position: relative;
+    display: block;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border: none;
+}
+
+.page-tile img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 300ms ease, filter 300ms ease;
+}
+
+.page-tile-placeholder {
+    position: absolute;
+    inset: 0;
+    background: #000;
+}
+
+.page-tile-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 24px;
+    background: linear-gradient(to top,
+            rgba(0, 0, 0, 0.55),
+            transparent 50%);
+    transition: background 300ms ease;
+}
+
+.page-tile-title {
+    position: relative;
+    display: inline-block;
+    font-family: var(--font-display);
+    font-weight: 400;
+    text-align: center;
+    margin: 0;
+    transform: translateY(0);
+    transition: transform 300ms ease;
+}
+
+/* Title underline */
+
+.page-tile-title::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -6px;
+    width: 0;
+    height: 1px;
+    background: #fff;
+    transform: translateX(-50%);
+    transition: width 300ms ease;
+}
+
+/* Hover */
+
+.page-tile:hover img {
+    transform: scale(1.04);
+    filter: brightness(0.75);
+}
+
+.page-tile:hover .page-tile-title {
+    transform: translateY(-50%);
+}
+
+.page-tile:hover .page-tile-title::after {
+    width: 100%;
+}
+
+.page-tile:hover .page-tile-overlay {
+    background: rgba(0, 0, 0, 0.25);
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .pages-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .pages-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 0 16px 48px;
+    }
+
+    .page-tile-overlay {
+        padding: 12px;
+        background: linear-gradient(to top,
+                rgba(0, 0, 0, 0.65),
+                transparent 65%);
+    }
+
+    .page-tile-title {
+        font-size: 1.2rem;
+    }
+
+    /* Touch devices: keep title in its original position */
+    .page-tile:hover .page-tile-title {
+        transform: none;
+    }
+
+    /* No hover interaction on touch layouts */
+    .page-tile:hover .page-tile-title::after {
+        width: 0;
+    }
+}
+
 
 /* ================= service page ================= */
 
