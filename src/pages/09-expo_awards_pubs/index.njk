@@ -43,6 +43,19 @@ ogDescription: This page showcases the exhibitions, awards and publications that
         {% endif %}
     </div>
     <h2>Exhibitions</h2>
+    <h3>Venezia Sanguina Amore - Spazio Arteria - 2026</h3>
+    <p>
+        <a href="https://www.instagram.com/p/Dfr6IF_N_Qb/" target="_blank">Link to the post.</a>
+    </p>
+    <p>Un incontro per celebrare, rappresentare e rendere visibile la comunità artistica di Venezia e dintorni: i corpi, gli
+        sguardi e le storie che la attraversano.
+    </p>
+    <div class="section">
+        {% set gallery = pageGalleries["expo_awards_pubs"]["2026-venezia_sanguina_amore"] %}
+        {% if gallery %}
+            {% include "gallery.njk" %}
+        {% endif %}
+    </div>
     <h3>Biennale di Fotografia Erotica 2026</h3>
     <p>
         <a href="https://erotica.jimdosite.com/" target="_blank">Website.</a>
