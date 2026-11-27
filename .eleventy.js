@@ -110,6 +110,15 @@ module.exports = function (eleventyConfig) {
         }
     });
 
+    eleventyConfig.addFilter("naturalSort", (items) => {
+        return [...items].sort((a, b) =>
+            a.inputPath.localeCompare(b.inputPath, undefined, {
+                numeric: true,
+                sensitivity: "base"
+            })
+        );
+    });
+
     // copio le immagini e gli script nella cartella di output
     eleventyConfig.addPassthroughCopy({
         "node_modules/photoswipe/dist/photoswipe-lightbox.esm.js": "js/photoswipe/photoswipe-lightbox.esm.js",

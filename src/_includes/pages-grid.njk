@@ -1,7 +1,8 @@
 {# pages-grid.njk #}
 {% set gridTag = gridTag | default("explore") %}
 <div class="pages-grid">
-    {% for item in collections.all %}
+    {% set sortedPages = collections.all | naturalSort %}
+    {% for item in sortedPages %}
         {% set hasGridTag = false %}
         {% for tag in item.data.tags %}
             {% if tag | trim == gridTag %}
