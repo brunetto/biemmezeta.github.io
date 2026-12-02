@@ -1,6 +1,7 @@
 const fs = require("fs");
 const path = require("path");
-const Image = require("@11ty/eleventy-img");
+// const Image = require("@11ty/eleventy-img");
+const { default: Image } = require("@11ty/eleventy-img");
 
 // prendo i titoli dalle cartelle, 
 // rimuovendo eventuali numeri iniziali e trattini, 
