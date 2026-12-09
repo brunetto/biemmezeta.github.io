@@ -1,0 +1,19 @@
+---
+layout: layout.njk
+title: Hospitality
+ogImage: /assets/og/hospitality.jpg
+grid_image: /assets/og/hospitality.jpg
+tags: food-things-hospitality
+permalink: /hospitality/
+---
+
+<section class="page-text">
+    <h1>Hospitality</h1>
+</section>
+<div class="section">
+    <h2 class="section-title"></h2>
+    {% set gallery = pageGalleries["food_things_hospitality"]["hospitality"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
