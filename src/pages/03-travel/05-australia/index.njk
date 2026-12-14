@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+title: Australia
+tags: travel
+permalink: /travel/australia/
+ogImage: /assets/og/australia.jpg
+grid_image: /assets/og/australia.jpg
+ogTitle: Australia - Biemmezeta
+ogDescription:  
+---
+
+<section class="page-text">
+    <h1>Australia</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Australia 2014</h2>
+    {% set gallery = pageGalleries["travel"]["australia-2014"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>

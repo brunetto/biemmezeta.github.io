@@ -1,0 +1,31 @@
+---
+layout: layout.njk
+title: Morocco
+tags: travel
+permalink: /travel/morocco/
+ogImage: /assets/og/morocco.jpg
+grid_image: /assets/og/morocco.jpg
+ogTitle: Morocco - Biemmezeta
+ogDescription: 
+---
+
+<section class="page-text">
+    <h1>Morocco</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Morocco 2026</h2>
+    {% set gallery = pageGalleries["travel"]["marocco-2026"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+    <h2 class="section-title">Morocco 2025</h2>
+    {% set gallery = pageGalleries["travel"]["marocco-2025"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+    <h2 class="section-title">Morocco 2019</h2>
+    {% set gallery = pageGalleries["travel"]["marocco-2019"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>

@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+title: Following the Orient Express 
+tags: travel
+permalink: /travel/venice-istambul/
+ogImage: /assets/og/istambul.jpg
+grid_image: /assets/og/istambul.jpg
+ogTitle: Following the Orient Express - Biemmezeta
+ogDescription: 
+---
+
+<section class="page-text">
+    <h1>From Venice to Istanbul</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Following the Orient Express 2010</h2>
+    {% set gallery = pageGalleries["travel"]["orient-express-2010"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>

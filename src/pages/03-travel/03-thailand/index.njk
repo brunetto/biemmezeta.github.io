@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+title: Thailand
+tags: travel
+permalink: /travel/thailand/
+ogImage: /assets/og/thailand.jpg
+grid_image: /assets/og/thailand.jpg
+ogTitle: Thailand - Biemmezeta
+ogDescription: 
+---
+
+<section class="page-text">
+    <h1>Thailand</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Thailand 2018</h2>
+    {% set gallery = pageGalleries["travel"]["thailand-2018"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
