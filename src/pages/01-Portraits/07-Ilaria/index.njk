@@ -1,0 +1,26 @@
+---
+layout: layout.njk
+title: Ilaria
+ogImage: /assets/og/portraits-ilaria.jpg
+grid_image: /assets/og/portraits-ilaria.jpg
+tags: portraits
+permalink: /portraits/ilaria/
+---
+
+<section class="page-text">
+    <h1>Ilaria</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Colors</h2>
+    {% set gallery = pageGalleries["portraits"]["ila-colors"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title">Bissuola</h2>
+    {% set gallery = pageGalleries["portraits"]["ila-bissuola"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
