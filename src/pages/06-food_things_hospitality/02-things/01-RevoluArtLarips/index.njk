@@ -1,0 +1,40 @@
+---
+layout: layout.njk
+title: Revoluart | Larips
+ogImage: /assets/og/things-revoluartlarips.jpg
+grid_image: /assets/og/things-revoluartlarips.jpg
+tags: things
+permalink: /revoluartlarips/
+---
+
+<section class="page-text">
+    <h1>Things</h1>
+</section>
+<div class="section">
+    <h2 class="section-title"></h2>
+    {% set gallery = pageGalleries["food_things_hospitality"]["things-revoluartlarips-fessa"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title"></h2>
+    {% set gallery = pageGalleries["food_things_hospitality"]["things-revoluartlarips-cravatte_messicane"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title"></h2>
+    {% set gallery = pageGalleries["food_things_hospitality"]["things-revoluartlarips-naso"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title"></h2>
+    {% set gallery = pageGalleries["food_things_hospitality"]["things-revoluartlarips-anello"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>

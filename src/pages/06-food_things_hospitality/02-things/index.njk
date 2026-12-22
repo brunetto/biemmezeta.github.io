@@ -10,10 +10,5 @@ permalink: /things/
 <section class="page-text">
     <h1>Things</h1>
 </section>
-<div class="section">
-    <h2 class="section-title"></h2>
-    {% set gallery = pageGalleries["food_things_hospitality"]["things"] %}
-    {% if gallery %}
-        {% include "gallery.njk" %}
-    {% endif %}
-</div>
+{% set gridTag = "things" %}
+{% include "pages-grid.njk" %}
