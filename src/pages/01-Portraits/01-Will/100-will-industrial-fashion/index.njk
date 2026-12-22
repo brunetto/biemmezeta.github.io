@@ -1,0 +1,28 @@
+---
+layout: layout.njk
+title: Industrial Fashion
+ogImage: /assets/pages/portraits/grid-images/will/will-industrial-fashion.jpg
+grid_image: /assets/pages/portraits/grid-images/will/will-industrial-fashion.jpg
+tags: portraits-will
+permalink: /portraits/will/industrial-fashion/
+---
+
+<section class="page-text">
+    <h1>Industrial Fashion</h1>
+    <p class="page-intro">
+        <a href="https://www.instagram.com/baldwillowtree/">
+            <b>Instagram</b>
+        </a>
+        |
+        <a href="https://beyondwill.my.canva.site/modeling-portfolio-website-in-black-white-grey-dark-modern-minimal-style">
+            <b>Portfolio</b>
+        </a>
+    </p>
+</section>
+<div class="section">
+    <h2 class="section-title">Industrial Fashion</h2>
+    {% set gallery = pageGalleries["portraits"]["will-industrial-fashion"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
