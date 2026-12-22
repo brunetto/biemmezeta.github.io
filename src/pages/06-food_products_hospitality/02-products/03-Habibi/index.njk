@@ -1,0 +1,19 @@
+---
+layout: layout.njk
+title: Habibi
+ogImage: /assets/og/products-habibi.jpg
+grid_image: /assets/og/products-habibi.jpg
+tags: products
+permalink: /habibi/
+---
+
+<section class="page-text">
+    <h1>Habibi</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Industrial Fashion</h2>
+    {% set gallery = pageGalleries["products"]["habibi-industrial-fashion"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
