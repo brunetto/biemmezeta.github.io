@@ -1,0 +1,21 @@
+---
+layout: layout.njk
+title: Netherlands
+tags: travel
+permalink: /travel/netherlands/
+ogImage: /assets/og/netherlands.jpg
+grid_image: /assets/og/netherlands.jpg
+ogTitle: Netherlands - Biemmezeta
+ogDescription:  
+---
+
+<section class="page-text">
+    <h1>Netherlands</h1>
+</section>
+<div class="section">
+    <h2 class="section-title">Netherlands</h2>
+    {% set gallery = pageGalleries["travel"]["netherlands"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
