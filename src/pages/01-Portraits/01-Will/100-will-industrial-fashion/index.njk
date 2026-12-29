@@ -1,14 +1,14 @@
 ---
 layout: layout.njk
 title: Industrial Fashion
-ogImage: /assets/pages/portraits/grid-images/will/will-industrial-fashion.jpg
-grid_image: /assets/pages/portraits/grid-images/will/will-industrial-fashion.jpg
+ogImage: /assets/pages/portraits/grid-images/will/will-urbex-industrial-fashion.jpg
+grid_image: /assets/pages/portraits/grid-images/will/will-urbex-industrial-fashion.jpg
 tags: portraits-will
-permalink: /portraits/will/industrial-fashion/
+permalink: /portraits/will/urbex-industrial-fashion/
 ---
 
 <section class="page-text">
-    <h1>Industrial Fashion</h1>
+    <h1>Urbex Industrial Fashion</h1>
     <p class="page-intro">
         <a href="https://www.instagram.com/baldwillowtree/">
             <b>Instagram</b>
@@ -20,8 +20,22 @@ permalink: /portraits/will/industrial-fashion/
     </p>
 </section>
 <div class="section">
-    <h2 class="section-title">Industrial Fashion</h2>
-    {% set gallery = pageGalleries["portraits"]["will-industrial-fashion"] %}
+    <h2 class="section-title">Urbex</h2>
+    {% set gallery = pageGalleries["portraits"]["will-urbex-industrial-fashion-urbex"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title">Industrial</h2>
+    {% set gallery = pageGalleries["portraits"]["will-urbex-industrial-fashion-industrial"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title">Fashion</h2>
+    {% set gallery = pageGalleries["portraits"]["will-urbex-industrial-fashion-fashion"] %}
     {% if gallery %}
         {% include "gallery.njk" %}
     {% endif %}
