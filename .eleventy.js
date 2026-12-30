@@ -131,6 +131,7 @@ module.exports = function (eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/css");
     eleventyConfig.addPassthroughCopy("src/robots.txt");
     eleventyConfig.addPassthroughCopy("src/favicon.ico");
+    eleventyConfig.addPassthroughCopy("src/apple-touch-icon.png");
 
     // aggiungo un dato globale con il timestamp di build, 
     // così posso forzare il refresh delle immagini in cache
