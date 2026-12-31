@@ -10,7 +10,7 @@ permalink: /portraits/alessia/
 <section class="page-text">
     <h1>Alessia</h1>
     <p class="page-intro">
-        <a href="https://www.instagram.com/baldwillowtree/">
+        <a href="https://www.instagram.com/ale_aiss_/">
             <b>Instagram</b>
         </a>
         |
@@ -33,4 +33,18 @@ permalink: /portraits/alessia/
         allowfullscreen="allowfullscreen"
         loading="lazy"
         title="Haunted Villa"></iframe>
+</div>
+<div class="section">
+    <h2 class="section-title">Venice</h2>
+    {% set gallery = pageGalleries["portraits"]["alessia-venice"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
+</div>
+<div class="section">
+    <h2 class="section-title">Queer Night</h2>
+    {% set gallery = pageGalleries["portraits"]["alessia-queer_night"] %}
+    {% if gallery %}
+        {% include "gallery.njk" %}
+    {% endif %}
 </div>
